@@ -69,4 +69,4 @@ A sample input file is included at [data/sample_logs.csv](http://github.com/stok
 
 For help resolving common issues, see the [Setup Guide](https://github.com/stokelyd/CMPT376W-A3/blob/main/docs/INSTALL.md#troubleshooting).
 
-For further support, please open an issue including a desciption of the problem, the command ran, and any error messages. Do *not* post private or sensative log data publically - if example data is required to reproduce the issue, provide a sanitized minimal example.
+For further support, please open an issue including a description of the problem, the command ran, and any error messages. Do *not* post private or sensitive log data publicly - if example data is required to reproduce the issue, provide a sanitized minimal example.

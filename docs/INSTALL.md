@@ -49,7 +49,7 @@ For a full description of supported arguments and log levels, see the [ README](
 
 | Problem | Solution |
 | :--- | :--- |
-| `File not found:` | Verify that the relative path to the csv file is correct, and that your terminal is in the repository root. |
+| `File not found:` | Verify that the relative path to the CSV file is correct, and that your terminal is in the repository root. |
 | `Cannot read file:` | Verify file permissions and relative path. |
 | `command not found: python` | On some computers, the python launcher is `python3` or `py` instead of `python` as used in the examples. |
 
