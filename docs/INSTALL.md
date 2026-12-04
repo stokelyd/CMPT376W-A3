@@ -43,7 +43,7 @@ Copy a CSV file into the project directory. By convention we recommend storing t
 python loglens.py --file "path/to/your/log/file.csv"
 ```
 
-For a full description of supported arguments and log levels, see the [ README](https://github.com/stokelyd/CMPT376W-A3/blob/main/README.md).
+For a full description of supported arguments and log levels, see the [README](https://github.com/stokelyd/CMPT376W-A3#usage).
 
 ## Troubleshooting
 
@@ -53,5 +53,5 @@ For a full description of supported arguments and log levels, see the [ README](
 | `Cannot read file:` | Verify file permissions and relative path. |
 | `command not found: python` | On some computers, the python launcher is `python3` or `py` instead of `python` as used in the examples. |
 
-For further support, please open an issue as specified in the [README](https://github.com/stokelyd/CMPT376W-A3/blob/main/docs/INSTALL.md#troubleshooting).
+For further support, please open an issue as specified in the [README](https://github.com/stokelyd/CMPT376W-A3#troubleshooting).
 
