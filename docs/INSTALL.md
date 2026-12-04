@@ -53,5 +53,5 @@ For a full description of supported arguments and log levels, see the [ README](
 | `Cannot read file:` | Verify file permissions and relative path. |
 | `command not found: python` | On some computers, the python launcher is `python3` or `py` instead of `python` as used in the examples. |
 
-For further support, please follow the troubleshooting and support guidance in the [README](https://github.com/stokelyd/CMPT376W-A3/blob/main/README.md).
+For further support, please follow the guidance in the [README](https://github.com/stokelyd/CMPT376W-A3/blob/main/docs/INSTALL.md#troubleshooting).
 
